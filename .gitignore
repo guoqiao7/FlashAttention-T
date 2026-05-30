@@ -21,3 +21,6 @@ dist/
 # Local/tooling
 .codex/
 .agents/
+
+# Local build
+build_cuda126/
