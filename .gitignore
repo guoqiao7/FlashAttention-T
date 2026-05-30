@@ -1,0 +1,23 @@
+# Python virtual env
+.venv/
+**/.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Build artifacts
+build/
+out/
+dist/
+*.o
+*.so
+*.a
+
+# Local/tooling
+.codex/
+.agents/
